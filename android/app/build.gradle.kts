@@ -9,7 +9,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.piliplus"
+    namespace = "io.github.whois733.piliplusplus"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.piliplus"
+        applicationId = "io.github.whois733.piliplusplus"
 //        minSdk = flutter.minSdkVersion
         minSdkVersion(23)
         targetSdk = flutter.targetSdkVersion

@@ -12,7 +12,7 @@ Future<VideoPlayerServiceHandler> initAudioService() async {
   return AudioService.init(
     builder: VideoPlayerServiceHandler.new,
     config: const AudioServiceConfig(
-      androidNotificationChannelId: 'com.example.piliplus.audio',
+      androidNotificationChannelId: 'io.github.whois733.piliplusplus.audio',
       androidNotificationChannelName: 'Audio Service PiliPlus',
       androidNotificationOngoing: true,
       androidStopForegroundOnPause: true,

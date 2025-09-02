@@ -1,4 +1,4 @@
-package com.example.piliplus
+package io.github.whois733.piliplusplus
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
